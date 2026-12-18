@@ -1,0 +1,88 @@
+@charset "utf-8";
+/* Contact 頁：在 site.css 的首頁大圖樣式之上的差異 + 表單 */
+.footerAlwaysatDown {
+    z-index: 10;
+}
+.showcase {
+    height: 87vh;
+}
+.video-container {
+    margin-bottom: 0px;
+}
+.z-index {
+    z-index: 10;
+}
+.container {
+    height: auto;
+    text-shadow: 3px 3px 5px #000000;
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+}
+/* 頁首下方留白（需在 .container 之後才不會被 height:auto 蓋掉） */
+.Move70px {
+    height: 70px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+#contact-form {
+    text-align: left;
+}
+.name-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.name-field {
+    flex: 1;
+    text-align: left;
+}
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input,
+textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.send-button {
+    padding: 10px 20px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+.send-button:hover {
+    background-color: #373737;
+}
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+    .name-container {
+        flex-direction: column;
+    }
+    input,
+    textarea {
+        font-size: 14px;
+    }
+    button {
+        font-size: 14px;
+    }
+}

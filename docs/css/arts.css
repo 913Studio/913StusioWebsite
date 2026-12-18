@@ -1,0 +1,131 @@
+@charset "utf-8";
+/* Arts 頁：大圖、篩選按鈕、圖庫、放大檢視 */
+.video-container {
+    height: 500px;
+    margin-top: 70px;
+    background-image: url(../image/banner-2.webp);
+}
+.video-container:after {
+    background: rgba(0, 0, 0, 0.2);
+}
+.btn01 {
+    border: 3px #E4E4E4 solid;
+    border-radius: 40px;
+    margin-top: -10px;
+}
+.btn01:hover {
+    cursor: pointer;
+}
+.active {
+    color: #000000;
+    background-color: #E4E4E4;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.container-adjust {
+    box-sizing: border-box;
+    margin-top: 30px;
+    height: 100%;
+}
+.filter {
+    color: #E4E4E4;
+    display: flex;
+    justify-content: center;
+}
+.all-btn {
+    display: flex;
+    max-width: 470px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+/* 圖庫 */
+.row-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.row-gallery + .row-gallery {
+    margin-top: -30px;
+}
+.gallery {
+    flex: 25%;
+    padding: 0 4px;
+    transition: 0.5s;
+    display: none;
+}
+.show {
+    display: block;
+}
+.image {
+    overflow: hidden;
+    margin-top: 8px;
+}
+.gallery img {
+    vertical-align: middle;
+    overflow: hidden;
+    width: 100%;
+    transition: 0.5s;
+}
+.gallery img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* 點圖放大 */
+.popup-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.9);
+    height: 100%;
+    width: 100%;
+    z-index: 100;
+    display: none;
+}
+.popup-img span {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    font-size: 60px;
+    font-weight: bolder;
+    color: #fff;
+    cursor: pointer;
+    z-index: 100;
+}
+.popup-img img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 70%;
+    max-height: 70%;
+    height: auto;
+    transition: 0.3s ease-in-out;
+}
+
+@media (max-width:1199px) {
+    .gallery {
+        flex: 50%;
+    }
+}
+@media (max-width:1000px) {
+    .gallery {
+        flex: 100%;
+    }
+}
+@media (max-width:450px) {
+    .all-btn {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .all-btn .btn01 {
+        margin: 5px;
+    }
+    .popup-img img {
+        width: 95%;
+    }
+}

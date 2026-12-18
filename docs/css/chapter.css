@@ -1,0 +1,42 @@
+@charset "utf-8";
+/* 小說章節頁：在 novel.css 之上的差異 */
+.Art-line {
+    padding-top: 27px;
+}
+.Art-line02 {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.sticky-folder {
+    z-index: 1000;
+}
+.text-shape {
+    font-style: italic;
+    font-weight: bold;
+}
+.text-shape02 {
+    font-weight: bold;
+}
+.btn01 {
+    border: 0;
+    margin-top: 0;
+}
+.btnfloatL {
+    float: left;
+}
+.btnfloatR {
+    float: right;
+}
+
+/* 各系列的大圖背景 */
+.series-genshin .video-container {
+    background-image: url(../image/genshin_banner.webp);
+}
+.series-genshin .video-container:after {
+    background: rgba(0, 0, 0, 0.1);
+}
+.series-mental_ill .video-container {
+    background-image: url(../image/scare.webp);
+    background-size: auto auto;
+    background-repeat: repeat-x;
+}

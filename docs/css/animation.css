@@ -1,0 +1,28 @@
+@charset "utf-8";
+/* Animation 頁 */
+.video-container {
+    background-image: url(../image/Arts_bg.webp);
+}
+.video-container:after {
+    background: rgba(0, 0, 0, 0.1);
+}
+.container-margin {
+    height: 100%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+hr.saperate-line {
+    border-top: 3px solid #E4E4E4;
+}
+@media (max-width:800px) {
+    .iframe {
+        width: 390px;
+        height: 325px;
+    }
+}
+@media (max-width:400px) {
+    .iframe {
+        width: 350px;
+        height: 230px;
+    }
+}

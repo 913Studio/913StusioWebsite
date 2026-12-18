@@ -1,0 +1,97 @@
+@charset "utf-8";
+/* Novel 列表頁與小說章節頁共用：文章、右側作品資料夾 */
+.video-container {
+    background-image: url(../image/paper.png);
+}
+hr.saperate-line {
+    border-top: 3px solid;
+    color: rgba(228, 228, 228, 0.5);
+}
+.Art-line {
+    padding-top: 20px;
+}
+.none-line {
+    display: none;
+}
+.title-color {
+    color: #E4E4E4;
+    margin-top: 15px;
+}
+.title-adjust {
+    margin-top: 50px;
+}
+.novels-adjust {
+    height: 100%;
+}
+.NBL {
+    color: #E4E4E4;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.NBL:hover {
+    color: #ACACAC;
+    transition: 0.3s;
+}
+.blanknothing {
+    height: 30px;
+}
+
+/* 作品資料夾 */
+.sticky-folder {
+    position: sticky;
+    top: 120px;
+    z-index: 5;
+    margin-top: 50px;
+}
+.folder {
+    background-color: transparent;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 170px;
+}
+.folder-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #E4E4E4;
+    border-radius: 7px;
+    text-align: center;
+    transition: 0.3s;
+}
+.folder-title:hover {
+    background: #E4E4E4;
+    color: #000000;
+    transition: 0.3s;
+}
+.folder-text {
+    color: #E4E4E4;
+    margin-bottom: -23px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+.collapse {
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+.collapse a {
+    color: #E4E4E4;
+    display: block;
+    padding-top: 5px;
+    padding-right: 0;
+    padding-bottom: 5px;
+    text-align: center;
+    width: 70%;
+    transition: 0.3s;
+    border-radius: 7px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.collapse a:hover {
+    background: #E4E4E4E4;
+    color: #000;
+    border-radius: 7px;
+    transition: 0.3s;
+}
